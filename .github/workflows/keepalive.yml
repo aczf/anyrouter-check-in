@@ -1,6 +1,6 @@
 name: Keepalive Workflow
 
-on:
+on: 
   schedule:
     # 每月 1 号北京时间早晨 8 点 (UTC 0:00) 运行一次
     - cron: '35 3 5,20 * *'
